@@ -1,5 +1,15 @@
 # mwp-toolkit
 
+Small standalone tools for working with AI agents. Each tool uses only the Python 3 standard library.
+
+| Tool | What it does |
+| --- | --- |
+| [run-local](#run-local) | Sends one prompt to a local Ollama model and prints the answer. |
+| [scrub-check](tools/scrub-check/README.md) | Scans a folder for personal data and secrets before you publish it. |
+| [read-and-log](tools/read-and-log/README.md) | Prints a file and records which agent read it. |
+
+## run-local
+
 `run-local.py` sends one prompt to a local Ollama model and prints the answer.
 
 It also prints one summary line: the model, load time, generation time, total time, token count, and GPU readings from before and after the run.
@@ -65,3 +75,5 @@ Other options:
 - `--keep-alive 0` unloads the model right after the run.
 
 Exit code 0 means success. Any other exit code means an error, and the error goes to stderr.
+
+See [CHANGELOG.md](CHANGELOG.md) and [CREDITS.md](CREDITS.md). Licensed under the [MIT License](LICENSE).
